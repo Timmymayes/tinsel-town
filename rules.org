@@ -1,4 +1,4 @@
-#+TITLE: GAME NAME: Rules
+#+TITLE: Tinsel Town: Rules
 #+AUTHOR: Tyler
 #+STARTUP: overview
 

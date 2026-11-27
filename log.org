@@ -1,4 +1,4 @@
-#+TITLE: GAME NAME: Design Log
+#+TITLE: Tinsel Town: Design Log
 #+AUTHOR: Tyler
 #+STARTUP: overview
 

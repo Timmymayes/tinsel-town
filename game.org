@@ -1,4 +1,4 @@
-#+TITLE: GAME NAME: Design Doc
+#+TITLE: Tinsel Town: Design Doc
 #+AUTHOR: Tyler
 #+STARTUP: overview
 #+TODO: IDEA DRAFT TESTING | STABLE CUT
